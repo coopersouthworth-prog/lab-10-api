@@ -12,6 +12,5 @@ Take a screenshot that shows the integration request and the Lambda function it 
 
 Name the Lambda function from your screenshot. Why did Chalice create this function instead of using `book-analyzer-dev-analyze_new_book` from Lab 07?
 
-**Your answer:**
-
+handlers are triggered by requests through API gateway while lab 07 requests are triggered by S3 events.
 ...
